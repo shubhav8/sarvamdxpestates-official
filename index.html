@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Signature Global </title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" href="./assets/images/img/favicon.png">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/jquery.fancybox.min.css">
+    <script src="./assets/js/lucid.js"></script>
+
+    <script>
+        function getAllParams() {
+            var vars = {};
+            const url = new URL(
+                window.location.href
+            );
+            for (let [key, value] of url.searchParams) {
+                vars[key] = value;
+            }
+            return vars;
+        }
+        var queryParams = getAllParams();
+    </script>
+
+
+    <!-- Start Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-MTNPPF66');</script>
+    <!-- End Google Tag Manager -->
+</head>
+
+<body class="thank-you-page">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MTNPPF66" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- Fixed Navigation -->
+    <nav class="navbar" id="mainNavbar">
+        <div class="navbar-container">
+            <!-- Builder Logo -->
+            <a href="#" target="_blank" class="navbar-logo"
+                onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+                <img src="./assets/images/img/project-logo.png" alt="Signature Global">
+            </a>
+
+            <!-- Desktop Menu -->
+            <ul class="navbar-menu" id="nav-menu">
+                <li><a href="#about" onclick="scroll_to_view('about')" class="nav-link active">About Project</a></li>
+                <li><a href="#highlights" onclick="scroll_to_view('highlights')" class="nav-link">Highlights</a></li>
+                <li><a href="#location" onclick="scroll_to_view('location')" class="nav-link">Location</a></li>
+                <!-- <li><a  href="#pricing"      onclick="scroll_to_view('pricing')"     class="nav-link">Pricing</a></li> -->
+                <li><a href="#amenities" onclick="scroll_to_view('amenities')" class="nav-link">Amenities</a></li>
+                <!-- <li><a href="#floor-plans" onclick="scroll_to_view('floor-plans')" class="nav-link">Floor Plans</a></li> -->
+                <li><a href="#contact" onclick="scroll_to_view('contact')" class="nav-link">Contact Us</a></li>
+            </ul>
+
+            <!-- Project Logo -->
+            <a href="#" class="navbar-logo" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+                <img src="./assets/images/img/developer-logo.png" class="desktop-banner" alt="Signature Global">
+                <!-- <img src="./assets/images/img/developer-logo.png" class="mobile-banner"   alt="Signature Global"> -->
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <i data-lucide="menu" width="24" height="24"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Full-Screen Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="mobile-menu-logo">
+                <div class="mobile-menu-logo-icon">
+                    <span style="color: var(--signature-green); font-weight: bold; font-size: 1.25rem;">SDE</span>
+                </div>
+                <div class="mobile-menu-logo-text">
+                    <div>Sarvam DXP Estate</div>
+                    <div style="font-size: 0.75rem; opacity: 0.6;">by Signature Global</div>
+                </div>
+            </div>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="#about" onclick="scroll_to_view('about')" class="mobile-menu-link active">About Project</a>
+            <a href="#highlights" onclick="scroll_to_view('highlights')" class="mobile-menu-link">Highlights</a>
+            <a href="#location" onclick="scroll_to_view('location')" class="mobile-menu-link">Location</a>
+            <!-- <a href="#pricing"  onclick="scroll_to_view('pricing')"   class="mobile-menu-link">Pricing</a> -->
+            <a href="#amenities" onclick="scroll_to_view('amenities')" class="mobile-menu-link">Amenities</a>
+            <a href="#floor-plans" onclick="scroll_to_view('floor-plans')" class="mobile-menu-link">Floor Plans</a>
+            <a href="#contact" onclick="scroll_to_view('contact')" class="mobile-menu-link">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-sectio" id="hero" style="padding-bottom: 0px;">
+        <img src="./assets/images/img/banner.jpg" class="desktop-banner" alt="">
+        <img src="./assets/images/img/mobile-banner.jpg" class="mobile-banner" alt="">
+
+
+        <!-- <div class="hero-content">
+            <h1 class="hero-title font-heading">The Address of Aspiration</h1>
+            <p class="hero-subtitle font-body">3 BHK Luxury Residences starting from ₹2.9 Cr* at Gurugram</p>
+            <button class="btn-primary" onclick="openModal()">Book a Private Tour</button>
+
+            <div class="hero-info-card">
+                <div class="hero-badges">
+                    <div class="hero-badge">
+                        <i data-lucide="check-circle" width="20" height="20"></i>
+                        <span>RERA Approved</span>
+                    </div>
+                    <div class="hero-badge">
+                        <i data-lucide="check-circle" width="20" height="20"></i>
+                        <span>Handover 2028</span>
+                    </div>
+                    <div class="hero-badge">
+                        <i data-lucide="check-circle" width="20" height="20"></i>
+                        <span>Sector 37D, Gurugram</span>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+        <div class="scroll-indicator"></div>
+    </section>
+
+    <!-- Township Overview / About Section -->
+    <section class="township-section" id="about">
+        <svg class="township-pattern" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <pattern id="townshipPattern" width="60" height="60" patternUnits="userSpaceOnUse">
+                    <circle cx="30" cy="30" r="1.5" fill="#1D4520" />
+                </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#townshipPattern)" />
+        </svg>
+
+        <div class="container">
+            <h2 class="section-title font-heading" style="text-align: center; margin-bottom: 3.5rem;">A New
+                Benchmark of Urban<br class="desktop-banner" /> Luxury on Dwarka Expressway</h2>
+            <div class="township-grid">
+                <div class="township-image">
+                    <img src="./assets/images/img/about.jpg" alt="Signature Global">
+                </div>
+
+                <div>
+
+                    <p
+                        style="color: var(--charcoal); font-size: 16px; line-height: 1.5; margin-bottom: 2.5rem;text-align: justify;">
+                        A luxurious, integrated township, situated on the Dwarka Expressway. It offers a complete
+                        ecosystem featuring planned infrastructure, essential healthcare facilities, and vibrant
+                        high-street retail. Its strategic positioning guarantees unparalleled convenience via the Dwarka
+                        Expressway, Southern Peripheral Road, NH-8, and the IGI Airport, making it the definitive choice
+                        for both luxury and effortless accessibility.
+                    </p>
+
+                    <div class="quick-facts">
+                        <div class="quick-fact-card">
+                            <div class="quick-fact-icon">
+                                <!-- <i data-lucide="building-2" width="24" height="24"></i> -->
+                                <img src="./assets/images/img/icons/Icon-1.svg" alt="">
+                            </div>
+                            <div class="quick-fact-title">Well planned Infrastructure</div>
+                            <div class="quick-fact-subtitle"> Integrated Urban Township</div>
+                        </div>
+                        <div class="quick-fact-card">
+                            <div class="quick-fact-icon">
+                                <!-- <i data-lucide="trees" width="24" height="24"></i> -->
+                                <img src="./assets/images/img/icons/Icon-2.svg" alt="">
+                            </div>
+                            <div class="quick-fact-title">Future-Ready Ecosystem</div>
+                            <div class="quick-fact-subtitle">A master-planned development</div>
+                        </div>
+                        <div class="quick-fact-card">
+                            <div class="quick-fact-icon">
+                                <!-- <i data-lucide="home" width="24" height="24"></i> -->
+                                <img src="./assets/images/img/icons/Icon-3.svg" alt="">
+
+                            </div>
+                            <div class="quick-fact-title">High Street Retail</div>
+                            <div class="quick-fact-subtitle">Entertainment & Lifestyle Conveniences</div>
+                        </div>
+                        <div class="quick-fact-card">
+                            <div class="quick-fact-icon">
+                                <!-- <i data-lucide="award" width="24" height="24"></i> -->
+                                <img src="./assets/images/img/icons/Icon-4.svg" alt="">
+
+                            </div>
+                            <div class="quick-fact-title">Luxury Residences</div>
+                            <div class="quick-fact-subtitle">3 BHK modern living spaces</div>
+                        </div>
+                    </div>
+
+                    <button class="btn-outline" onclick="openModal()">Explore the Township</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-divider container">
+            <div class="bottom-divider-line"></div>
+        </div>
+    </section>
+
+    <!-- Project Highlights -->
+    <section class="highlights-section" id="highlights">
+        <div class="container">
+            <h2 class="section-title font-heading">Why Choose Sarvam/ Crafted for Connoisseurs of Comfort, Space &
+                Style</h2>
+            <div class="section-divider"></div>
+
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <!-- <i data-lucide="home" width="32" height="32"></i> -->
+                        <img src="./assets/images/img/icons/Icon-5.svg" alt="">
+
+                    </div>
+                    <h3 class="highlight-title">Luxury Pools</h3>
+                    <p class="highlight-description"> 7 Swimming Pools with 2 Heated Pools</p>
+                    <div class="highlight-underline"></div>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <!-- <i data-lucide="waves" width="32" height="32"></i> -->
+                        <img src="./assets/images/img/icons/Icon-6.svg" alt="">
+
+                    </div>
+                    <h3 class="highlight-title">Grand Clubhouses</h3>
+                    <p class="highlight-description"> 80,000 sq. ft. of Two Grand Clubhouses</p>
+                    <div class="highlight-underline"></div>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <!-- <i data-lucide="sun" width="32" height="32"></i> -->
+                        <img src="./assets/images/img/icons/Icon-7.svg" alt="">
+
+                    </div>
+                    <h3 class="highlight-title">Private Dining</h3>
+                    <p class="highlight-description"> Chef on Call for Private Dining</p>
+                    <div class="highlight-underline"></div>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <!-- <i data-lucide="trees" width="32" height="32"></i> -->
+                        <img src="./assets/images/img/icons/Icon-8.svg" alt="">
+
+                    </div>
+                    <h3 class="highlight-title">Grand Lobby</h3>
+                    <p class="highlight-description"> Majestic Triple Height Entrance Lobby</p>
+                    <div class="highlight-underline"></div>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <!-- <i data-lucide="dumbbell" width="32" height="32"></i> -->
+                        <img src="./assets/images/img/icons/Icon-9.svg" alt="">
+
+                    </div>
+                    <h3 class="highlight-title">Advanced Security</h3>
+                    <p class="highlight-description"> 5-Tier Security System</p>
+                    <div class="highlight-underline"></div>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <!-- <i data-lucide="shield" width="32" height="32"></i> -->
+                        <img src="./assets/images/img/icons/Icon-10.svg" alt="">
+
+                    </div>
+                    <h3 class="highlight-title">Prime Location</h3>
+                    <p class="highlight-description"> Right on Dwarka Expressway</p>
+                    <div class="highlight-underline"></div>
+                </div>
+            </div>
+
+            <div class="highlights-gallery">
+                <div class="gallery-item">
+                    <img src="./assets/images/img/gallery-1.jpg" alt="Interior">
+                </div>
+                <div class="gallery-item">
+                    <img src="./assets/images/img/gallery-2.jpg" alt="Balcony View">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location-section" id="location">
+        <div class="container">
+            <h2 class="section-title font-heading" style="text-align: left; margin-bottom: 3rem;">Live at the Centre of
+                Connectivity, Convenience & Culture</h2>
+
+
+
+            <div class="location-grid">
+                <!-- Map Side - Desktop Only -->
+                <div class="location-map">
+                    <div class="map-placeholder">
+                        <!-- <svg class="map-pattern" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <pattern id="locationGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+                                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1D4520" stroke-width="0.5" />
+                                </pattern>
+                            </defs>
+                            <rect width="100%" height="100%" fill="url(#locationGrid)" />
+                        </svg>
+                        <div class="map-pin">
+                            <div class="map-pin-circle">
+                                <img src="./assets/images/img/icons/Icon-11.svg" alt="">
+
+                            </div>
+                            <div class="map-pin-label">Signature Global</div>
+                        </div> -->
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3508.1177749441913!2d76.96459437528189!3d28.445865875767254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d17363a37d519%3A0xe5ccd799fd6aa485!2sSignature%20Global%20Deluxe%20DXP!5e0!3m2!1sen!2sin!4v1762772768517!5m2!1sen!2sin"
+                            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="location-cards">
+                        <div class="location-card img-icon_">
+                            <div class="location-card-icon">
+                                <img src="./assets/images/img/icons/Icon-11.svg" alt="">
+
+                            </div>
+                            <div class="location-card-name"> Dwarka Expressway</div>
+                            <div class="location-card-distance"> 100m</div>
+                        </div>
+                        <div class="location-card img-icon_">
+                            <div class="location-card-icon">
+                                <img src="./assets/images/img/icons/Icon-12.svg" alt="">
+
+                            </div>
+                            <div class="location-card-name">IGI Airport </div>
+                            <div class="location-card-distance">29.2kms</div>
+                        </div>
+                        <div class="location-card img-icon_">
+                            <div class="location-card-icon">
+                                <img src="./assets/images/img/icons/Icon-13.svg" alt="">
+
+                            </div>
+                            <div class="location-card-name"> DLF Cyberhub </div>
+                            <div class="location-card-distance">18.2kms</div>
+                        </div>
+                        <div class="location-card img-icon_">
+                            <div class="location-card-icon">
+                                <img src="./assets/images/img/icons/Icon-14.svg" alt="">
+
+                            </div>
+                            <div class="location-card-name"> Ambience Mall </div>
+                            <div class="location-card-distance">22kms</div>
+                        </div>
+                        <div class="location-card img-icon_">
+                            <div class="location-card-icon">
+                                <img src="./assets/images/img/icons/Icon-15.svg" alt="">
+
+                            </div>
+                            <div class="location-card-name"> Omaxe Celebrartion Mall</div>
+                            <div class="location-card-distance">13kms</div>
+                        </div>
+                        <div class="location-card img-icon_">
+                            <div class="location-card-icon">
+                                <img src="./assets/images/img/icons/Icon-16.svg" alt="">
+
+                            </div>
+                            <div class="location-card-name"> Fortis Hospital</div>
+                            <div class="location-card-distance">18.4kms</div>
+                        </div>
+                    </div>
+
+                    <button class="btn-whatsapp" onclick="openWhatsAppModal()">
+                         <!-- <img src="./assets/images/img/icons/Icon-18.svg" alt=""> -->
+                        Get Directions on WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-divider container">
+            <div class="bottom-divider-line"></div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <!-- <section class="pricing-section" id="pricing">
+        <div class="container">
+            <h2 class="section-title font-heading">Transparent Pricing, Premium Living</h2>
+            <p class="section-subtitle">Choose the home that fits your lifestyle</p>
+            <div class="section-divider"></div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-icon">
+                        <i data-lucide="home" width="32" height="32"></i>
+                    </div>
+                    <div class="pricing-type">2 BHK Residences</div>
+                    <div>
+                        <div class="pricing-label">Starting Price</div>
+                        <div class="pricing-amount">₹2.45 Cr Onwards</div>
+                    </div>
+                    <div>
+                        <div class="pricing-label">Super Area</div>
+                        <div class="pricing-size">1,750 sq. ft.</div>
+                    </div>
+                    <button class="btn-primary" style="width: 100%; margin-top: 1rem;" onclick="openModal()">Request
+                        Details</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-icon">
+                        <i data-lucide="home" width="32" height="32"></i>
+                    </div>
+                    <div class="pricing-type">3 BHK Residences</div>
+                    <div>
+                        <div class="pricing-label">Starting Price</div>
+                        <div class="pricing-amount">₹3.20 Cr Onwards</div>
+                    </div>
+                    <div>
+                        <div class="pricing-label">Super Area</div>
+                        <div class="pricing-size">2,250 sq. ft.</div>
+                    </div>
+                    <button class="btn-primary" style="width: 100%; margin-top: 1rem;" onclick="openModal()">Request
+                        Details</button>
+                </div>
+            </div>
+
+            <p class="pricing-note">*Prices are subject to change. Contact us for current offers and payment plans.</p>
+        </div>
+    </section> -->
+
+    <!-- Featured Floor Plan -->
+    <section class="featured-floor-plan" id="featured-floor-plan">
+        <div class="container">
+            <div class="floor-plan-wrapper">
+                <div class="floor-plan-card">
+                    <div class="floor-plan-image" id="floorPlanImage">
+                        <div class="floor-plan-overlay">
+                            <button class="btn-signature-green" onclick="openModal()">View Floor Plan</button>
+                        </div>
+                    </div>
+                    <div class="floor-plan-content">
+                        <span class="featured-badge">FEATURED FLOOR PLAN</span>
+                        <h3 class="floor-plan-title">3 BHK</h3>
+                        <p class="floor-plan-price">₹2.9 Cr* Onwards</p>
+                        <p class="floor-plan-area">Carpet Area – <span onclick="openModal()" style="cursor: pointer;">
+                                On Request</span></p>
+                        <button class="btn-signature-green" onclick="openModal()">View Floor Plan</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="amenities-section" id="amenities">
+        <div class="container">
+            <h2 class="section-title font-heading">Step Into a World That Speaks <br class="desktop-banner" /> Elegance
+                in Every Detail</h2>
+            <p class="section-subtitle">Discover Life, Leisure & Luxury, A world within your world.</p>
+            <div class="section-divider"></div>
+
+            <div class="carousel-container">
+                <div class="carousel-main">
+                    <div class="carousel-slide active" data-index="0">
+                        <img src="assets/images/img/amenities/amenities-1.jpg" alt="Infinity Pool">
+                        <div class="carousel-overlay"></div>
+                        <div class="carousel-content">
+                            <div class="carousel-accent"></div>
+                            <h3 class="carousel-title font-heading">Retail Arcade</h3>
+                            <p class="carousel-description">High-Street Retail just steps from your home</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide" data-index="1">
+                        <img src="assets/images/img/amenities/amenities-2.jpg" alt="Gymnasium">
+                        <div class="carousel-overlay"></div>
+                        <div class="carousel-content">
+                            <div class="carousel-accent"></div>
+                            <h3 class="carousel-title font-heading">High Street Shopping Complex</h3>
+                            <p class="carousel-description">Entertainment & Lifestyle Conveniences — All Within the
+                                Township</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide" data-index="2">
+                        <img src="assets/images/img/amenities/amenities-3.jpg" alt="Landscaped Gardens">
+                        <div class="carousel-overlay"></div>
+                        <div class="carousel-content">
+                            <div class="carousel-accent"></div>
+                            <h3 class="carousel-title font-heading">Basketball Court</h3>
+                            <p class="carousel-description">Thoughtfully Designed Entertainment & Lifestyle Conveniences
+                            </p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide" data-index="3">
+                        <img src="assets/images/img/amenities/amenities-4.jpg" alt="Premium Clubhouse">
+                        <div class="carousel-overlay"></div>
+                        <div class="carousel-content">
+                            <div class="carousel-accent"></div>
+                            <h3 class="carousel-title font-heading"> Swimming pools</h3>
+                            <p class="carousel-description">7 Swimming pools with 2 heated pools</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide" data-index="4">
+                        <img src="assets/images/img/amenities/amenities-5.jpg" alt="Wellness & Spa">
+                        <div class="carousel-overlay"></div>
+                        <div class="carousel-content">
+                            <div class="carousel-accent"></div>
+                            <h3 class="carousel-title font-heading"> Pavilion with Pool Deck</h3>
+                            <p class="carousel-description">A Lifestyle Wrapped in Luxury, Privacy & Comfort</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide" data-index="5">
+                        <img src="assets/images/img/amenities/amenities-6.jpg" alt="Kids Play Area">
+                        <div class="carousel-overlay"></div>
+                        <div class="carousel-content">
+                            <div class="carousel-accent"></div>
+                            <h3 class="carousel-title font-heading">Grand Triple Height Entrance Lobby</h3>
+                            <p class="carousel-description">Your tranquil haven awaits with luxurious lifestyle & top
+                                amenities</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-nav-btn prev" onclick="changeSlide(-1)">
+                    <i data-lucide="chevron-left" width="24" height="24"></i>
+                </button>
+                <button class="carousel-nav-btn next" onclick="changeSlide(1)">
+                    <i data-lucide="chevron-right" width="24" height="24"></i>
+                </button>
+
+                <div class="carousel-thumbnails" id="carouselThumbnails"></div>
+
+                <div class="carousel-counter">
+                    <p class="carousel-counter-text">
+                        Showing <span class="carousel-counter-highlight" id="currentSlide">1</span> of
+                        <span class="carousel-counter-highlight">6</span> Amenities
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floor Plans Section -->
+    <section class="floor-plans-section" id="floor-plans">
+        <svg class="floor-plans-pattern" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1D4520" stroke-width="0.5" />
+                </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)" />
+        </svg>
+
+        <!-- <div class="container">
+            <h2 class="section-title font-heading">Thoughtfully Designed Floor Plans</h2>
+            <p class="section-subtitle">Spacious layouts crafted for modern living</p>
+            <div class="section-divider"></div>
+
+            <div class="floor-plans-grid">
+                <div class="floor-plan-item">
+                    <div class="floor-plan-diagram">
+                        <svg class="floor-plan-grid-pattern" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <pattern id="smallGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                                    <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#D4AF37" stroke-width="0.5" />
+                                </pattern>
+                            </defs>
+                            <rect width="100%" height="100%" fill="url(#smallGrid)" />
+                        </svg>
+                        <div class="floor-plan-layout">
+                            <div class="floor-plan-box">
+                                <div class="floor-plan-room" style="top: 8px; left: 8px; right: 8px; height: 80px;">
+                                    <span>Living</span>
+                                </div>
+                                <div class="floor-plan-room" style="bottom: 8px; left: 8px; width: 96px; height: 64px;">
+                                    <span>Bed 1</span>
+                                </div>
+                                <div class="floor-plan-room"
+                                    style="bottom: 8px; right: 8px; width: 96px; height: 64px;">
+                                    <span>Bed 2</span>
+                                </div>
+                                <div class="floor-plan-room" style="top: 96px; right: 8px; width: 64px; height: 48px;">
+                                    <span>Kit</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floor-plan-info">
+                        <h3 class="floor-plan-config font-heading">2 BHK Residences</h3>
+                        <p class="floor-plan-size">1,750 sq. ft.</p>
+                        <button class="btn-primary" style="width: 100%;" onclick="openModal()">
+                            <i data-lucide="eye" width="20" height="20"
+                                style="display: inline; vertical-align: middle; margin-right: 8px;"></i>
+                            View Detailed Plan
+                        </button>
+                    </div>
+                </div>
+                <div class="floor-plan-item">
+                    <div class="floor-plan-diagram">
+                        <svg class="floor-plan-grid-pattern" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <pattern id="smallGrid2" width="20" height="20" patternUnits="userSpaceOnUse">
+                                    <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#D4AF37" stroke-width="0.5" />
+                                </pattern>
+                            </defs>
+                            <rect width="100%" height="100%" fill="url(#smallGrid2)" />
+                        </svg>
+                        <div class="floor-plan-layout">
+                            <div class="floor-plan-box">
+                                <div class="floor-plan-room" style="top: 8px; left: 8px; right: 8px; height: 80px;">
+                                    <span>Living</span>
+                                </div>
+                                <div class="floor-plan-room" style="bottom: 8px; left: 8px; width: 72px; height: 56px;">
+                                    <span>Bed 1</span>
+                                </div>
+                                <div class="floor-plan-room"
+                                    style="bottom: 8px; left: 88px; width: 64px; height: 56px;">
+                                    <span>Bed 2</span>
+                                </div>
+                                <div class="floor-plan-room"
+                                    style="bottom: 8px; right: 8px; width: 64px; height: 56px;">
+                                    <span>Bed 3</span>
+                                </div>
+                                <div class="floor-plan-room" style="top: 96px; right: 8px; width: 56px; height: 48px;">
+                                    <span>Kit</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floor-plan-info">
+                        <h3 class="floor-plan-config font-heading">3 BHK Residences</h3>
+                        <p class="floor-plan-size">2,250 sq. ft.</p>
+                        <button class="btn-primary" style="width: 100%;" onclick="openModal()">
+                            <i data-lucide="eye" width="20" height="20"
+                                style="display: inline; vertical-align: middle; margin-right: 8px;"></i>
+                            View Detailed Plan
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-branding">
+                    <h2 class="contact-heading font-heading">Urban Luxury </h2>
+                    <p class="contact-text">A luxurious, integrated township on Dwarka Expressway</p>
+                    <ul class="contact-features">
+                        <li class="contact-feature">
+                            <span class="contact-feature-dot"></span>
+                            <span>3 BHK Luxury Residences</span>
+                        </li>
+                        <li class="contact-feature">
+                            <span class="contact-feature-dot"></span>
+                            <span>Starting from ₹2.9 Cr*</span>
+                        </li>
+                        <li class="contact-feature">
+                            <span class="contact-feature-dot"></span>
+                            <span>RERA Approved</span>
+                        </li>
+                    </ul>
+                </div>
+
+
+
+
+                <div class="contact-form-wrapper">
+                    <div id="contactFormContainer">
+                        <h3 class="contact-form-title font-heading">Get in Touch</h3>
+                        <p class="contact-form-subtitle">Our team will connect with you shortly</p>
+
+                        <div id="footer_form">
+                            <div class="form-group">
+                                <label class="form-label" for="footer_name"> Name*</label>
+                                <input type="text" id="footer_name" class="form-input" placeholder="Your Full name"
+                                    oninput="footerInput()" autocomplete="off" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label bottom-query-text" for="footer_phone">Phone Number*</label>
+                                <div class=" footer-phone-field">
+                                    <input type="text" class="footer-country form-input " value="+91" disabled>
+                                    <input type="tel" id="footer_phone" class="form-input footer-phone-field"
+                                        placeholder="Enter Number" required autocomplete="off" maxlength="10"
+                                        minlength="10" oninput="footerInput()"
+                                        onkeyup="if (/\D/g.test(this.value)) this.value = this.value.replace(/\D/g, '')">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="footer_email">Email</label>
+                                <input type="email" id="footer_email" class="form-input" placeholder="your@email.com">
+                            </div>
+
+                            <!-- <div class="form-group">
+                                <label class="form-label" for="contact-interest">Interested in</label>
+                                <select id="contact-interest" class="form-select">
+                                    <option value="">Select configuration</option>
+                                    <option value="2bhk">2 BHK</option>
+                                    <option value="3bhk">3 BHK</option>
+                                    <option value="both">Both</option>
+                                </select>
+                            </div> -->
+
+                            <!-- <div class="footer-query-box">
+                                <input class="" type="checkbox" id="footer_checkbox" value="value" checked=""
+                                    onclick="footerInput()">
+                                <div class="footerterms-and-condition-block position-relative">
+                                    <label for="footer_checkbox">By
+                                        clicking on submit you authorize us to get in touch with you over a
+                                        call, SMS, E-mail, Whatsapp or any other communication
+                                        channel.
+                                    </label><br>
+                                </div>
+                            </div> -->
+
+                            <div class="footer-query-box"
+                                style="display: flex; align-items: center; margin-top: 5px; margin-bottom: 30px;">
+                                <input class="checkbox-form checkbox-form-footer" type="checkbox" id="footer_checkbox"
+                                    value="value" checked="" onclick="footerInput()">
+                                <div class="terms-and-condition-block position-relative w-100"
+                                    style="text-align: left;">
+                                    <label for="footer_checkbox" class="sidecondition-label footer-sidecondition-label">
+                                        Terms and
+                                        conditions</label>
+                                    <label class="sidecheck-box" for="footer_checkbox"
+                                        style="display: none; position: absolute; transition: all 1.5s ease 0s;">
+                                        By clicking on submit you authorize us to get in touch with you over a
+                                        call, SMS, E-mail, Whatsapp or any other communication
+                                        channel.
+                                    </label><br>
+                                </div>
+                            </div>
+
+
+                            <div class="bottom-query-box float_L">
+                                <button type="button" class="btn-primary bottom-query-submit btn-style-one"
+                                    style="width: 100%;" id="contactus_footer" disabled>Send Inquiry</button>
+                                <div class="bottom-query-submit btn-primary ftbuttonload"
+                                    style="display: none;text-align: center;"><i
+                                        class="fa fa-spinner fa-pulse"></i>Sending...
+                                </div>
+                            </div>
+
+
+                            <!-- <button type="submit" class="btn-primary" style="width: 100%;">Send Inquiry</button> -->
+                        </div>
+                    </div>
+
+
+
+
+
+                    <div id="contactSuccessMessage" class="success-message hidden">
+                        <div class="success-icon">
+                            <i data-lucide="check" width="40" height="40"></i>
+                        </div>
+                        <h3 class="success-title font-heading">Thank You!</h3>
+                        <p class="success-text">Our representative will connect with you shortly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <!-- <div class="footer-divider"></div> -->
+        <div class="footer-content container">
+            <!-- <h2 class="footer-heading font-heading">Experience Luxury Living</h2>
+            <p class="footer-text">Schedule an exclusive site visit and witness the epitome of elegance</p>
+            <button class="btn-primary" onclick="openModal()">Book Your Site Visit</button> -->
+
+            <div class="footer-legal">
+                <!-- <p class="footer-copyright">© 2024 Urban Luxury. All rights reserved.</p> -->
+                <p class="footer-disclaimer">
+                    <a href="privacy-policy.html" class="privacy-policy-page">Privacy Policy</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lead Form Modal -->
+    <div class="modal" id="leadFormModal">
+        <div class="modal-content">
+            <div id="modalFormContainer">
+                <div class="modal-header">
+                    <div>
+                        <h3 class="modal-title font-heading">Book Your Private Tour</h3>
+                        <p class="modal-description">Fill in your details and our expert will reach out to you shortly
+                        </p>
+                    </div>
+                    <button class="modal-close" onclick="closeModal()">
+                        <i data-lucide="x" width="20" height="20"></i>
+                    </button>
+                </div>
+
+                <div class="modal-form">
+                    <div class="form-group">
+                        <!-- <label class="form-label" for="modal_name">Full Name</label> -->
+                        <!-- <i data-lucide="user" class="input-icon" width="20" height="20"></i> -->
+                        <input type="text" class="form-input" placeholder="Enter your name" required id="modal_name"
+                            autocomplete="off" oninput="modalInput()">
+                        <span id="modalerror_name" class="error-modal"> Your FUll Name</span>
+                    </div>
+
+
+                    <div class="form-group">
+                        <!-- <label class="form-label" for="modal_phone">Phone Number</label> -->
+
+                        <div style="display: flex;">
+                            <input type="text" class="form-control form-input" placeholder="+91" disabled
+                                style="width: 48px;    padding: 8px;border-radius: 8px 0px 0px 8px;">
+
+
+                            <input type="text" class="form-control form-input" name="mobile" placeholder="Mobile No*"
+                                id="modal_phone" autocomplete="off" maxlength="10" minlength="10" oninput="modalInput()"
+                                onkeyup="if (/\D/g.test(this.value)) this.value = this.value.replace(/\D/g, '')"
+                                style="border-radius: 0px 8px 8px 0px;" />
+                        </div>
+                        <span id="modalerror_mobile" class="error-modal">Please Enter Number</span>
+                        <span id="recorderror_modal" class="error-modal"></span>
+                    </div>
+
+
+
+                    <div class="form-group col-md-6">
+                        <!-- <label class="form-label" for="modal_email">Email</label> -->
+                        <input type="text" class="form-control form-input" name="email" placeholder="Email ID"
+                            id="modal_email" autocomplete="off" />
+                        <span id="modalerror_email" class="error-modal">Please Enter Valid Email Address</span>
+                    </div>
+
+
+                    <div class="form-group col-md-6">
+                        <textarea class="form-control form-input" name="query" id="modal_msg" placeholder="Message"
+                            tabindex="2" autocomplete="off"></textarea>
+                    </div>
+
+                    <div class="modal-query-box"
+                        style="display: flex; align-items: center;margin-top: 5px; margin-bottom: 20px;">
+                        <input class="" style="accent-color: #d3ae39;" type="checkbox" id="modal_checkbox" value="value"
+                            checked="" onclick="modalInput()">
+                        <div class="terms-and-condition-block position-relative w-100">
+                            <label for="modal_checkbox" class="condition-label"> Terms and conditions</label>
+                            <label class="check-box" for="modal_checkbox"
+                                style="display: none; position: absolute; transition: all 1.5s ease 0s;">By
+                                clicking on submit you authorize us to get in touch with you over a
+                                call, SMS, E-mail, Whatsapp or any other communication
+                                channel.</label><br>
+                        </div>
+                    </div>
+
+
+
+                    <div align="center">
+                        <button id="contactus_modal" class="button btn-primary btn-style-one" disabled
+                            style="width: 100%;">Submit
+                            Request</button>
+                        <button class="button modalbuttonload btn-primary btn-style-one"
+                            style="display: none;width: 100%;">Sending...</button>
+                    </div>
+
+                    <!-- <button type="submit" class="btn-primary" style="width: 100%;">Submit Request</button> -->
+                    <!-- <p class="form-privacy">We respect your privacy. Your information is secure with us.</p> -->
+
+
+
+
+
+                </div>
+            </div>
+
+            <div id="modalSuccessMessage" class="success-message hidden">
+                <div class="success-icon">
+                    <i data-lucide="check-circle-2" width="40" height="40"></i>
+                </div>
+                <h3 class="success-title font-heading">Request Submitted!</h3>
+                <p class="success-text">Thank you for your interest. Our team will contact you within 24 hours.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Form Modal -->
+    <div class="modal" id="whatsappFormModal">
+        <div class="modal-content"
+            style="background: linear-gradient(135deg, rgba(236, 229, 221, 0.98), rgba(236, 229, 221, 0.95)); max-width: 28rem; border: 1px solid rgba(37, 211, 102, 0.3);">
+            <!-- WhatsApp Wallpaper Background -->
+            <div
+                style="position: absolute; inset: 0; opacity: 0.38; background: url('assets/images/img/whats-app-form-bg.png') center/cover; pointer-events: none;">
+            </div>
+            <div style="position: absolute; inset: 0; background: rgba(255, 255, 255, 0.12); pointer-events: none;">
+            </div>
+
+            <div id="whatsappFormContainer" style="position: relative; z-index: 1;">
+                <!-- Close Button -->
+                <button onclick="closeWhatsAppModal()"
+                    style="position: absolute; top: 0; right: 0; width: 40px; height: 40px; border-radius: 50%; background: rgba(255, 255, 255, 0.8); border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 10;">
+                    <i data-lucide="x" width="20" height="20" style="color: #666;"></i>
+                </button>
+
+                <!-- WhatsApp Icon Header -->
+                <div style="display: flex; justify-content: center; margin-bottom: 1.5rem;">
+                    <div
+                        style="width: 64px; height: 64px; background: linear-gradient(135deg, #25D366, #128C7E); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);">
+                        <i data-lucide="message-circle" width="32" height="32" style="color: white;"></i>
+                    </div>
+                </div>
+
+                <!-- Title -->
+                <!-- <h3
+                    style="font-size: 1.5rem; color: var(--signature-green); text-align: center; margin-bottom: 0.5rem; font-family: 'Playfair Display', serif;">
+                    Get Directions to Signature Global
+                </h3> -->
+
+                <!-- Subtitle -->
+                <p style="font-size: 0.875rem; color: #666; text-align: center; margin-bottom: 1.5rem;">
+                    Share your details and we'll send you directions instantly on WhatsApp.
+                </p>
+
+                <!-- Form -->
+                <div style="display: flex; flex-direction: column; ">
+                    <div class="form-group modal-container-group">
+                        <label class="form-label" for="side_name" style="color: var(--charcoal);">Name *</label>
+                        <input type="text" id="side_name" autocomplete="off" oninput="sideInput()" class="form-input"
+                            placeholder="Enter your name" required
+                            style="background: white; border: 1px solid #D1D5DB;">
+                        <span id="sideerror_name" class="error-side">Please Enter Your
+                            Name</span>
+                    </div>
+
+
+
+
+
+
+
+
+                    <!-- <div class="form-group modal-container-group">
+                        <label class="form-label" for="whatsapp-mobile" style="color: var(--charcoal);">Mobile Number
+                            *</label>
+                        <input type="tel" id="whatsapp-mobile" class="form-input" placeholder="+91 XXXXX XXXXX" required
+                            style="background: white; border: 1px solid #D1D5DB;">
+                    </div> -->
+
+
+                    <div class="form-group modal-container-group col-md-6 col-sm-12 co-xs-12">
+                        <label class="form-label" for="whatsapp-mobile" style="color: var(--charcoal);">Mobile Number
+                            *</label>
+                        <div style="display: flex;">
+                            <input type="text" class="form-control form-input" value="+91" disabled
+                                style="width: 48px; color: #696969; padding: 8px;border-radius: 8px 0px 0px 8px">
+                            <input type="text" class="form-control form-input" name="mobile" placeholder="Mobile*"
+                                id="side_phone" autocomplete="off" maxlength="10" minlength="10" oninput="sideInput()"
+                                onkeyup="if (/\D/g.test(this.value)) this.value = this.value.replace(/\D/g, '')"
+                                style="border-radius: 0px 8px 8px 0px" />
+                        </div>
+                        <span id="sideerror_mobile" class="error-side">Please Enter
+                            Number</span>
+                        <span id="recorderror_side" class="error-side"></span>
+                    </div>
+
+                    <div class="form-group modal-container-group col-md-12 col-sm-12 co-xs-12">
+                        <label class="form-label" for="side_email" style="color: var(--charcoal);">Email</label>
+                        <input type="text" name="email" class="form-control form-input" placeholder="Email ID"
+                            id="side_email" autocomplete="off" />
+                        <span id="sideerror_email" class="error-side">Please Enter Valid Email
+                            Address</span>
+                    </div>
+
+                    <div class="side-query-box"
+                        style="display: flex; align-items: center; margin-top: 5px; margin-bottom: 30px;position: relative;">
+                        <input class="side-checkbox_color" type="checkbox" id="side_checkbox" value="value" checked=""
+                            onclick="sideInput()">
+                        <div class="terms-and-condition-block position-relative w-100">
+                            <label for="side_checkbox" class="sidecondition-label"> Terms and
+                                conditions</label>
+                            <label class="sidecheck-box" for="side_checkbox"
+                                style="display: none; position: absolute; transition: all 1.5s ease 0s;">By
+                                clicking on submit you authorize us to get in touch with you over a
+                                call, SMS, E-mail, Whatsapp or any other communication
+                                channel.</label><br>
+                        </div>
+                    </div>
+
+
+                    <div>
+                        <button type="button" class="btn-style-one btn-whatsapp" id="contactus_side"
+                            style="width: 100%;  justify-content: center;" disabled><i data-lucide="message-circle"
+                                width="20" height="20"></i> SUBMIT</button>
+                        <button type="button" class="btn-style-one btn-whatsapp  sidebuttonload d-none"
+                            style="width: 100%;  justify-content: center;display: none;">SENDING...</button>
+                    </div>
+
+
+                </div>
+            </div>
+
+            <div id="whatsappSuccessMessage" class="success-message hidden" style="position: relative; z-index: 1;">
+                <div class="success-icon" style="background: linear-gradient(135deg, #25D366, #128C7E);">
+                    <i data-lucide="check" width="40" height="40"></i>
+                </div>
+                <h3 class="success-title font-heading">Message Sent Successfully!</h3>
+                <p class="success-text">We'll connect with you shortly on WhatsApp</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating CTA Button -->
+    <div class="floating-cta">
+        <button class="floating-btn" onclick="openModal()">
+            <i data-lucide="phone" class="floating-icon" width="20" height="20"></i>
+            Book a Site Visit
+        </button>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <div class="mobile-bottom-nav">
+        <button onclick="openModal()">
+            <i data-lucide="phone" width="20" height="20"></i>
+            <span>Enquire Now</span>
+        </button>
+    </div>
+
+
+
+    <script src="./assets/js/jquery.min.js"></script>
+    <script src="./assets/js/jquery.fancybox.js"></script>
+    <script src="./assets/js/custom.js"></script>
+    <script src="./assets/js/contact.js"></script>
+
+
+
+
+
+</body>
+
+
+
+<script>
+
+    function scroll_to_view(sectionId) {
+        event.preventDefault();
+        console.log(event);
+        document.getElementById(sectionId).scrollIntoView({ behavior: 'smooth' });
+    }
+    if (sessionStorage.getItem('scrollToSection') != null) {
+        document.addEventListener("DOMContentLoaded", function (event) {
+            const scrollToSection = sessionStorage.getItem('scrollToSection');
+            document.getElementById(scrollToSection).scrollIntoView({ behavior: "smooth", block: "end", inline: "nearest" });
+
+            const navbar = document.getElementById('nav-menu');
+            const navitem = navbar.querySelectorAll('li');
+
+            navitem.forEach(item => {
+                item.classList.remove('current')
+                let itemText = item.innerText.toLowerCase();
+                if (itemText == scrollToSection) {
+                    item.classList.add('current');
+                }
+            })
+            sessionStorage.removeItem('scrollToSection');
+        });
+    }
+
+    $('a').one('click', function (e) {
+        if (e.currentTarget.className != "nav-link") {
+            e.preventDefault();
+            if (window.location.href.indexOf('?') != -1) {
+                this.href = this.href + "?" + window.location.href.slice(window.location.href.indexOf('?') + 1);
+            }
+            this.click();
+        }
+    });
+
+
+</script>
+
+</html>
